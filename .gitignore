@@ -1,0 +1,12 @@
+target/
+*.log
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+*.class
+test-output/
+.DS_Store
+chromedriver
