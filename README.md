@@ -1,14 +1,15 @@
-# Obilet Selenium Test Otomasyonu
+# Obilet UI Test Otomasyonu (Otel Sıralama)
 
-Bu proje, Obilet.com üzerinde otel arama, filtreleme ve sıralama işlemlerini test eden Selenium Java projesidir.
+Bu proje, **Obilet.com** üzerinde otel arama, "Yarım Pansiyon" filtreleme ve "Fiyat (Düşükten Yükseğe)" sıralama işlemlerini test eden Selenium Java projesidir.
 
-## Özellikler
-- Java & Selenium WebDriver
-- Page Object Model (POM) yapısı
-- TestNG Framework
-- Chrome Options (Pop-up engelleme)
+## 🛠 Teknolojiler
+- **Dil:** Java
+- **Kütüphane:** Selenium WebDriver
+- **Framework:** TestNG
+- **Yapı:** Page Object Model (POM)
 
-## Kurulum
+## 🚀 Kurulum
+Proje dizininde terminali açın ve şu komutu çalıştırın:
 ```bash
 mvn clean test
 ```
